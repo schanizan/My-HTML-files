@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Apabila Usaha Tidak Menemui Nilainya di Sisi Allah</title>
+<style>
+  :root {
+    --ink: #26332f;
+    --muted: #63716b;
+    --paper: #fbfaf6;
+    --card: #ffffff;
+    --green: #245b49;
+    --green-soft: #eaf2ed;
+    --gold: #b58a45;
+    --line: #e7e8df;
+    --serif: Georgia, "Times New Roman", serif;
+    --sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font: 16px/1.75 var(--sans);
+    -webkit-font-smoothing: antialiased;
+  }
+  .page { width: min(820px, calc(100% - 36px)); margin: 0 auto; padding: 34px 0 64px; }
+  header {
+    padding: clamp(28px, 6vw, 56px);
+    background: linear-gradient(145deg, #173f34, #2d6652);
+    color: #fff;
+    border-radius: 22px;
+    margin-bottom: 28px;
+  }
+  .eyebrow {
+    color: #d9c49a; text-transform: uppercase; letter-spacing: .13em;
+    font-size: .72rem; font-weight: 700; margin: 0 0 16px;
+  }
+  h1 {
+    font: 400 clamp(2rem, 6vw, 3.35rem)/1.13 var(--serif);
+    letter-spacing: -.035em; margin: 0 0 18px; max-width: 680px;
+  }
+  .dek { color: #e6eee9; font-size: 1.05rem; max-width: 620px; margin: 0; }
+  .meta { margin-top: 26px; color: #c9d9d1; font-size: .83rem; }
+  main { background: transparent; }
+  .intro {
+    font: 1.18rem/1.8 var(--serif);
+    color: #3c4a44; padding: 0 4px 22px; border-bottom: 1px solid var(--line);
+  }
+  h2 {
+    font: 400 clamp(1.55rem, 4vw, 2.05rem)/1.25 var(--serif);
+    margin: 42px 0 14px; color: #214d3f;
+  }
+  h3 { font-size: 1.08rem; line-height: 1.4; margin: 0 0 7px; color: #29483d; }
+  p { margin: 0 0 15px; }
+  .arabic {
+    font: 1.45rem/2.05 "Times New Roman", serif;
+    direction: rtl; text-align: right; color: #214d3f;
+    background: var(--green-soft); padding: 18px 20px; border-radius: 14px;
+    margin: 18px 0 8px;
+  }
+  .translation { color: var(--muted); font-size: .92rem; margin: 0 2px 18px; }
+  .verse-list { display: grid; gap: 12px; margin: 18px 0 22px; }
+  .verse {
+    background: var(--card); border: 1px solid var(--line); border-radius: 14px;
+    padding: 17px 19px;
+  }
+  .verse strong { color: var(--green); }
+  .note {
+    border-left: 3px solid var(--gold); padding: 12px 16px; margin: 18px 0 22px;
+    background: #f5f1e8; border-radius: 0 10px 10px 0; color: #4f5148;
+  }
+  .cards { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 13px; margin: 18px 0 22px; }
+  .card {
+    background: var(--card); border: 1px solid var(--line); border-radius: 14px;
+    padding: 17px 18px;
+  }
+  .card p { color: #53615a; font-size: .94rem; margin: 0; }
+  .tag {
+    display: inline-block; color: var(--green); background: var(--green-soft);
+    border-radius: 30px; padding: 3px 9px; font-size: .75rem; font-weight: 700; margin-bottom: 9px;
+  }
+  ul { padding-left: 1.25rem; margin: 8px 0 18px; }
+  li { margin: 0 0 9px; padding-left: 3px; }
+  .contrast {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 16px 0 22px;
+  }
+  .contrast div { border-radius: 12px; padding: 15px; }
+  .world { background: #f0eee8; }
+  .divine { background: var(--green-soft); }
+  .contrast small { display: block; font-size: .72rem; letter-spacing: .08em; text-transform: uppercase; font-weight: 700; color: var(--muted); margin-bottom: 5px; }
+  .contrast p { margin: 0; font-size: .94rem; }
+  .closing {
+    margin-top: 42px; padding: 25px clamp(20px, 5vw, 34px);
+    border-radius: 18px; background: #1e493c; color: #fff;
+  }
+  .closing h2 { color: #f1dfb9; margin-top: 0; }
+  .closing p { color: #edf3ef; }
+  .closing .arabic { background: rgba(255,255,255,.1); color: #fff; }
+  footer { color: var(--muted); font-size: .82rem; text-align: center; padding: 25px 8px 0; }
+  .sources { font-size: .9rem; color: var(--muted); }
+  a { color: var(--green); }
+  @media (max-width: 620px) {
+    .page { width: min(100% - 24px, 820px); padding-top: 12px; }
+    header { border-radius: 16px; padding: 28px 23px; }
+    .cards, .contrast { grid-template-columns: 1fr; }
+    body { font-size: 15.5px; line-height: 1.72; }
+    .arabic { font-size: 1.28rem; padding: 15px; }
+  }
+  @media print {
+    body { background: #fff; }
+    .page { width: 100%; padding: 0; }
+    header, .closing { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+    .card, .verse { break-inside: avoid; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+  <header>
+    <p class="eyebrow">Renungan daripada Surah al-Kahf</p>
+    <h1>Apabila Usaha Tidak Menemui Nilainya di Sisi Allah</h1>
+    <p class="dek">Kita boleh berasa sangat sibuk melakukan kebaikan, tetapi adakah usaha itu benar-benar berada di jalan yang diredai Allah?</p>
+    <div class="meta">Renungan ringkas · Surah al-Kahf, ayat 103–106</div>
+  </header>
+
+  <main>
+    <p class="intro">Manusia lazimnya mengukur kejayaan melalui hasil yang kelihatan: pangkat, pengaruh, kekayaan, pujian dan jumlah pencapaian. Namun, al-Quran mengingatkan bahawa ukuran manusia tidak semestinya sama dengan ukuran Allah. Ada usaha yang kelihatan hebat di mata manusia tetapi tersasar daripada petunjuk. Ada pula kebaikan kecil yang tidak diketahui sesiapa, namun sangat bernilai di sisi-Nya.</p>
+
+    <h2>1. Amaran tentang kerugian yang tidak disedari</h2>
+    <p>Dalam Surah al-Kahf, Allah mengemukakan satu soalan yang mengajak manusia berfikir:</p>
+    <div class="arabic" lang="ar">قُلْ هَلْ نُنَبِّئُكُم بِالْأَخْسَرِينَ أَعْمَالًا ۝ الَّذِينَ ضَلَّ سَعْيُهُمْ فِي الْحَيَاةِ الدُّنْيَا وَهُمْ يَحْسَبُونَ أَنَّهُمْ يُحْسِنُونَ صُنْعًا</div>
+    <p class="translation">Maksudnya: “Katakanlah: Mahukah Kami khabarkan kepada kamu tentang orang yang paling rugi amal perbuatannya? Iaitu orang yang sia-sia usahanya dalam kehidupan dunia, sedangkan mereka menyangka bahawa mereka melakukan sebaik-baik pekerjaan.” (Al-Kahf 18:103–104)</p>
+
+    <div class="verse-list">
+      <div class="verse"><strong>Al-akhsarīn — yang paling rugi.</strong> Kerugian yang dimaksudkan bukan sekadar gagal memperoleh hasil dunia, tetapi kerugian yang lebih besar: usaha tidak membawa kepada keselamatan dan keredaan Allah.</div>
+      <div class="verse"><strong>Ḍalla sa‘yuhum — usaha mereka tersesat.</strong> Bukan semestinya mereka tidak berusaha. Mereka mungkin bersungguh-sungguh, tetapi arah atau asas usaha itu tidak benar.</div>
+      <div class="verse"><strong>Wa hum yaḥsabūna — sedangkan mereka menyangka.</strong> Inilah sisi yang sangat menggerunkan: seseorang boleh tersilap sambil berasa dirinya betul. Keyakinan semata-mata tidak menjamin kebenaran.</div>
+    </div>
+
+    <p>Ayat seterusnya menjelaskan bahawa golongan yang dimaksudkan ialah mereka yang kufur terhadap ayat-ayat Tuhan dan pertemuan dengan-Nya, lalu amalan mereka tidak mempunyai nilai di akhirat (18:105–106). Para mufassir seperti al-Tabari, al-Qurtubi dan Ibn Kathir membincangkan beberapa golongan dalam riwayat tafsir. Namun, pengajaran ayat ini bersifat umum: manusia perlu menilai usaha berdasarkan iman dan petunjuk, bukan semata-mata perasaan bahawa dirinya sedang melakukan kebaikan.</p>
+
+    <div class="note"><strong>Catatan penting:</strong> Ayat ini bukan lesen untuk melabel orang lain sebagai kafir atau menentukan amalan seseorang pasti tertolak. Kesilapan, perbezaan pandangan dan kekurangan dalam amalan tidak secara automatik menjadikan seseorang termasuk dalam golongan yang disebut. Penilaian iman, niat dan kedudukan seseorang di sisi Allah bukan urusan kita untuk diputuskan secara mudah.</div>
+
+    <h2>2. Apakah maksud mempermainkan ayat Allah dan para rasul?</h2>
+    <p>Al-Quran mengecam perbuatan menjadikan wahyu, agama dan para rasul sebagai bahan ejekan atau penghinaan. Dalam Surah al-Tawbah 9:65–66, disebut satu peristiwa ketika sekumpulan orang berdalih bahawa mereka hanya berbual dan bergurau selepas memperolok-olokkan Allah, ayat-ayat-Nya dan Rasul-Nya.</p>
+    <p>Dalam kehidupan hari ini, perbuatan yang boleh termasuk dalam lingkungan penghinaan agama antaranya:</p>
+    <ul>
+      <li>Menjadikan Allah, wahyu, al-Quran atau para rasul sebagai bahan hinaan dan ejekan.</li>
+      <li>Mengejek sesuatu hukum agama semata-mata kerana ia datang daripada wahyu, bukan sekadar bertanya tentang hikmah atau perinciannya.</li>
+      <li>Menghina ibadah atau ajaran agama dengan tujuan merendahkan agama itu sendiri.</li>
+    </ul>
+    <p>Namun, kita perlu membezakan antara penghinaan dengan pertanyaan yang ikhlas, perbincangan ilmiah, perbezaan pendapat, gurauan yang tidak bertujuan menghina, atau seseorang yang tersalah kata. Konteks, maksud dan keadaan perlu diteliti. Menghukum sesuatu ucapan sebagai salah juga berbeza daripada menghukum individu tertentu sebagai kafir.</p>
+    <p>Apabila berada dalam majlis yang memperolok-olokkan ayat Allah, Surah al-An‘am 6:68 mengajar orang beriman supaya berpaling daripada perbualan tersebut sehingga mereka beralih kepada perkara lain.</p>
+
+    <h2>3. Apabila niat baik tidak semestinya menjadikan cara kita betul</h2>
+    <p>Seseorang mungkin benar-benar mahu melakukan kebaikan, tetapi tersilap dari segi keutamaan, kaedah atau kefahaman. Beberapa contoh berikut ialah ruang muhasabah, bukan keputusan bahawa semua pelakunya telah melakukan dosa besar atau amalannya pasti tertolak.</p>
+
+    <div class="cards">
+      <div class="card">
+        <span class="tag">Keutamaan</span>
+        <h3>Ibadah sehingga mengabaikan tanggungjawab</h3>
+        <p>Beribadah itu mulia, tetapi tidak wajar sehingga mengabaikan nafkah, kesihatan, keluarga atau amanah kerja. Nabi ﷺ mengajar keseimbangan antara hak Allah, diri dan keluarga (Sahih al-Bukhari, 1968; 5063).</p>
+      </div>
+      <div class="card">
+        <span class="tag">Akhlak</span>
+        <h3>Bersedekah tetapi mengungkit dan menghina</h3>
+        <p>Sumbangan yang besar boleh dicemari dengan menyakiti penerima. Al-Baqarah 2:264 mengingatkan agar sedekah tidak dirosakkan dengan ungkitan dan kata-kata yang menyakitkan.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Kaedah</span>
+        <h3>Menggunakan cara haram untuk tujuan agama</h3>
+        <p>Menipu, menerima rasuah atau memalsukan kutipan atas alasan mahu membantu agama tetap bercanggah dengan tuntutan amanah. Lihat al-Baqarah 2:188 dan Sahih Muslim 1015.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Keadilan</span>
+        <h3>Mendakwa mempertahankan Islam tetapi berlaku zalim</h3>
+        <p>Menyebarkan fitnah, mengaibkan orang atau menyebarkan tuduhan tanpa bukti bukan cara yang dibenarkan. Allah memerintahkan keadilan walaupun terhadap pihak yang tidak disukai (al-Ma’idah 5:8).</p>
+      </div>
+      <div class="card">
+        <span class="tag">Ilmu</span>
+        <h3>Menyebarkan hadis atau hukum tanpa semakan</h3>
+        <p>Niat berkongsi ilmu perlu disertai tanggungjawab menyemak. Al-Hujurat 49:6 mengajar supaya berita diperiksa, manakala al-Isra’ 17:36 melarang mengikuti sesuatu tanpa ilmu.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Ketaatan</span>
+        <h3>Mengikut pemimpin tanpa menilai kebenaran</h3>
+        <p>Hormat kepada guru atau pemimpin tidak bermaksud membenarkan kesalahan mereka. Prinsip hadis: ketaatan hanyalah dalam perkara yang makruf (Sahih al-Bukhari, 7145).</p>
+      </div>
+      <div class="card">
+        <span class="tag">Amalan</span>
+        <h3>Menetapkan ganjaran ibadah tanpa sandaran</h3>
+        <p>Berhati-hati apabila sesuatu amalan diberikan bilangan, waktu atau ganjaran khusus lalu disandarkan kepada agama tanpa dalil yang sah. Hadis tentang perkara baharu dalam urusan agama terdapat dalam Sahih Muslim 1718. Perincian isu bid‘ah mempunyai perbahasan ilmiah; bukan semua kaedah atau alat baharu dianggap bid‘ah.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Muhasabah</span>
+        <h3>Sibuk membetulkan orang, lupa memperbaiki diri</h3>
+        <p>Menasihati orang lain tetap perlu, tetapi jangan sampai kita mengabaikan kelemahan sendiri. Al-Baqarah 2:44 mengingatkan tentang percanggahan antara menyuruh kebaikan dengan melupakan diri sendiri.</p>
+      </div>
+    </div>
+
+    <h2>4. Ukuran Allah tidak sama dengan ukuran manusia</h2>
+    <p>Nilai sesuatu amalan bukan hanya pada saiz, populariti atau hasil yang boleh dilihat. Antara perkara yang ditekankan oleh al-Quran dan hadis ialah iman, keikhlasan, amanah, keadilan, manfaat dan keadaan hati. Kita tidak mengetahui kedudukan sebenar seseorang di sisi Allah; contoh berikut membantu kita menilai semula ukuran kejayaan sendiri.</p>
+
+    <div class="contrast">
+      <div class="world"><small>Ukuran yang sering dipandang manusia</small><p>Pangkat tinggi, jawatan besar dan pengaruh luas.</p></div>
+      <div class="divine"><small>Nilai yang perlu dijaga</small><p>Amanah, keadilan dan tanggungjawab dalam jawatan itu (al-Nisa’ 4:58).</p></div>
+      <div class="world"><small>Ukuran yang sering dipandang manusia</small><p>Jumlah sedekah yang besar.</p></div>
+      <div class="divine"><small>Nilai yang perlu dijaga</small><p>Keikhlasan dan pengorbanan berbanding kemampuan. Hadis tentang satu dirham yang mengatasi sedekah seratus ribu dirham diriwayatkan dalam Sunan al-Nasa’i 2527.</p></div>
+      <div class="world"><small>Ukuran yang sering dipandang manusia</small><p>Populariti penceramah dan jumlah pengikut.</p></div>
+      <div class="divine"><small>Nilai yang perlu dijaga</small><p>Ilmu yang bermanfaat, walaupun mengajar seorang anak membaca al-Fatihah. Nabi ﷺ menyebut kelebihan menyampaikan ilmu dan kebaikan (Sahih al-Bukhari 3461).</p></div>
+      <div class="world"><small>Ukuran yang sering dipandang manusia</small><p>Kemewahan yang diberikan kepada keluarga.</p></div>
+      <div class="divine"><small>Nilai yang perlu dijaga</small><p>Kasih sayang, kehadiran, layanan baik dan tanggungjawab terhadap keluarga (antaranya Sahih al-Tirmidhi 3895).</p></div>
+      <div class="world"><small>Ukuran yang sering dipandang manusia</small><p>Jumlah tontonan, tanda suka dan pujian di media sosial.</p></div>
+      <div class="divine"><small>Nilai yang perlu dijaga</small><p>Menjaga maruah orang, menahan lidah dan tidak menyebarkan keburukan. Setiap perkataan diperhatikan (Qaf 50:18).</p></div>
+      <div class="world"><small>Ukuran yang sering dipandang manusia</small><p>Hidup yang kelihatan mudah dan bebas daripada ujian.</p></div>
+      <div class="divine"><small>Nilai yang perlu dijaga</small><p>Kesabaran, syukur dan cara seseorang menghadapi ujian. Hadis Sahih Muslim 2999 menerangkan bahawa urusan orang beriman mempunyai kebaikan apabila dia bersyukur atau bersabar.</p></div>
+      <div class="world"><small>Ukuran yang sering dipandang manusia</small><p>Perbuatan kecil yang tidak mendapat perhatian.</p></div>
+      <div class="divine"><small>Nilai yang perlu dijaga</small><p>Mengalihkan sesuatu yang mengganggu laluan orang juga dikira sedekah (Sahih Muslim 35).</p></div>
+    </div>
+
+    <h2>5. Bagaimana memastikan usaha kita tidak tersasar?</h2>
+    <p>Ayat-ayat ini bukan mengajak kita hidup dalam ketakutan sehingga tidak berani berbuat apa-apa. Sebaliknya, ia mengajar kita supaya sentiasa menyemak arah dan memperbaiki diri.</p>
+    <ul>
+      <li><strong>Semak asasnya:</strong> Adakah tindakan ini selari dengan al-Quran dan Sunnah, serta kefahaman ilmu yang muktabar?</li>
+      <li><strong>Semak niat:</strong> Adakah aku mencari keredaan Allah atau sebenarnya mengejar pujian, pengaruh dan pengiktirafan?</li>
+      <li><strong>Semak caranya:</strong> Adakah cara aku melakukan kebaikan itu jujur, adil dan tidak menzalimi sesiapa?</li>
+      <li><strong>Semak keutamaannya:</strong> Adakah aku menjaga hak Allah, hak diri, keluarga dan amanah yang dipertanggungjawabkan?</li>
+      <li><strong>Semak kesediaan menerima teguran:</strong> Adakah aku sanggup membetulkan diri apabila bukti menunjukkan aku tersilap?</li>
+    </ul>
+    <p>Jangan jadikan ayat ini alat untuk menghukum orang lain. Jadikan ia cermin untuk memeriksa diri sendiri. Kita tidak ditugaskan menentukan siapa yang paling mulia di sisi Allah, tetapi kita dituntut berusaha membetulkan iman, niat dan amalan.</p>
+
+    <section class="closing">
+      <h2>Penutup: Jangan hanya kelihatan berjaya</h2>
+      <p>Dunia mengajar kita supaya menjadi seseorang yang kelihatan hebat. Al-Quran mengajar kita supaya menjadi hamba yang benar di sisi Allah.</p>
+      <p>Mungkin manusia tidak melihat usaha kita menjaga amanah. Mungkin tiada siapa tahu kita menahan marah, membantu seseorang secara senyap, berlaku jujur ketika ada peluang untuk menipu, atau terus bersabar ketika hidup terasa berat. Namun, tiada satu pun kebaikan yang tersembunyi daripada Allah.</p>
+      <p>Justeru, jangan hanya bertanya: “Berapa banyak yang telah aku lakukan?” Tanyalah juga: “Adakah yang aku lakukan itu benar, ikhlas dan diredai Allah?”</p>
+      <div class="arabic" lang="ar">رَبَّنَا لَا تُزِغْ قُلُوبَنَا بَعْدَ إِذْ هَدَيْتَنَا وَهَبْ لَنَا مِن لَّدُنكَ رَحْمَةً ۚ إِنَّكَ أَنتَ الْوَهَّابُ</div>
+      <p class="translation" style="color:#d9e5de">“Wahai Tuhan kami, janganlah Engkau pesongkan hati kami sesudah Engkau memberi petunjuk kepada kami, dan kurniakanlah kepada kami rahmat dari sisi-Mu. Sesungguhnya Engkaulah Yang Maha Pemberi.” (Ali ‘Imran 3:8)</p>
+    </section>
+
+    <h2>Rujukan ringkas</h2>
+    <p class="sources">Al-Quran: al-Kahf 18:103–106, 18:110; al-Tawbah 9:65–66; al-An‘am 6:68; al-Baqarah 2:188, 2:264; al-Ma’idah 5:8; al-Hujurat 49:6; al-Isra’ 17:36; al-Nisa’ 4:58; Qaf 50:18; Ali ‘Imran 3:8. Tafsir: al-Tabari, al-Qurtubi, Ibn Kathir dan al-Sa‘di pada ayat-ayat berkaitan. Hadis: Sahih al-Bukhari, Sahih Muslim, Sunan al-Nasa’i dan Jami‘ al-Tirmidhi seperti dirujuk dalam artikel.</p>
+    <p class="sources">Artikel ini ialah ringkasan renungan, bukan fatwa. Nombor hadis boleh berbeza mengikut edisi dan sistem penomboran. Untuk isu hukum yang khusus, rujuk ahli ilmu yang berkelayakan.</p>
+  </main>
+  <footer>Semoga Allah membimbing kita kepada kebenaran dan menerima amal yang ikhlas.</footer>
+</div>
+</body>
+</html>
